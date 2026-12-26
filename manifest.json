@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "1.3.4",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.3.4.apk",
-  "sizeBytes": 5667445,
-  "sha256": "88c4508d51d788c90d41ea7afbc8e9f505f1ade988d1a11171b4c808672dbbf7",
+  "versionCode": 20,
+  "versionName": "1.4.0.9",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.4.0.9.apk",
+  "sizeBytes": 5705891,
+  "sha256": "9f4992b798421167ec464c83e82268acb5957cd55e17ba09c30c4365374c0294",
   "notes": {
-    "en": "The update sheet animates, toolbar icons that were invisible in dark mode are fixed, the dark theme is deep navy instead of pure black, and settings are now collapsible groups that open and close smoothly. The speed slider shows Arabic-Indic digits in Arabic.",
-    "ar": "شيت التحديث بقى فيه أنيميشن خفيف، وأيقونات الشريط اللي كانت مش باينة في الدارك اتصلحت، والدارك بقى كحلي غامق بدل الأسود الصريح، والإعدادات بقت مجموعات بتفتح وتقفل بسلاسة. وكمان سلايدر السرعة بيعرض أرقام عربية."
+    "en": "A first-launch welcome tour, a built-in viewer for video, audio, images and PDF with playback speed and pinch zoom, and a new-download sheet where you can rename the file, pick the folder, set a speed limit and choose Direct - remembered for next time.",
+    "ar": "جولة ترحيب أول ما تفتح التطبيق، ومشغّل جوه التطبيق للفيديو والصوت والصور والـ PDF بسرعة تشغيل وتكبير بإيدك، وشيت تحميل جديد تختار فيه اسم الملف والمجلد والسرعة و Direct، وبيتفتكر اختياراتك المرة الجاية."
   }
 }
