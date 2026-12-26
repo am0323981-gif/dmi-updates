@@ -1,0 +1,11 @@
+{
+  "versionCode": 12,
+  "versionName": "1.2.1",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/DMI-1.2.1-da50206a.apk",
+  "sizeBytes": 5577140,
+  "sha256": "678ec946053b808cb4fee350502a110da4ef454ced9b8cba2fb974ef2a3a769b",
+  "notes": {
+    "en": "Settings fixes: the search field hint, the vibration label, and the last theme option.",
+    "ar": "إصلاحات في الإعدادات: نص خانة البحث، وسطر الاهتزاز، وآخر اختيار في المظهر."
+  }
+}
