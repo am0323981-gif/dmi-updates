@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.1",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/DMI-1.2.1-da50206a.apk",
-  "sizeBytes": 5577140,
-  "sha256": "678ec946053b808cb4fee350502a110da4ef454ced9b8cba2fb974ef2a3a769b",
+  "versionCode": 14,
+  "versionName": "1.2.3",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/DMI-1.2.3-f324fd76.apk",
+  "sizeBytes": 5605888,
+  "sha256": "1022d6341da88fd27cea6cbdd57e273b858e457245d64205e63595f9947898b8",
   "notes": {
-    "en": "Settings fixes: the search field hint, the vibration label, and the last theme option.",
-    "ar": "إصلاحات في الإعدادات: نص خانة البحث، وسطر الاهتزاز، وآخر اختيار في المظهر."
+    "en": "Update button in Settings: check for a new version, download it inside DMI and install it. Tapping a download link now starts the download instead of doing nothing.",
+    "ar": "زرار التحديث في الإعدادات: يشيّك على نسخة جديدة، ينزّلها جوه DMI ويثبّتها. والدوسة على لينك تحميل بقت تنزّل فعلاً بدل ما تعمل ولا حاجة."
   }
 }
