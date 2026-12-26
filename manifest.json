@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "1.4.0.9",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.4.0.9.apk",
-  "sizeBytes": 5705891,
-  "sha256": "9f4992b798421167ec464c83e82268acb5957cd55e17ba09c30c4365374c0294",
+  "versionCode": 21,
+  "versionName": "1.4.0.10",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.4.0.10.apk",
+  "sizeBytes": 5710807,
+  "sha256": "1c0c995907235fad78db2e672a517fbe1892ad185b3247b222b5b8150cc595d9",
   "notes": {
-    "en": "A first-launch welcome tour, a built-in viewer for video, audio, images and PDF with playback speed and pinch zoom, and a new-download sheet where you can rename the file, pick the folder, set a speed limit and choose Direct - remembered for next time.",
-    "ar": "جولة ترحيب أول ما تفتح التطبيق، ومشغّل جوه التطبيق للفيديو والصوت والصور والـ PDF بسرعة تشغيل وتكبير بإيدك، وشيت تحميل جديد تختار فيه اسم الملف والمجلد والسرعة و Direct، وبيتفتكر اختياراتك المرة الجاية."
+    "en": "The app now wears the logo's red instead of blue: buttons, switches, progress bars, sliders and selected states, a deeper red in light mode and a brighter one in the navy dark theme so it stays readable. Viewer images now fill the screen width.",
+    "ar": "التطبيق بقى باللون الأحمر بتاع اللوجو بدل الأزرق: الأزرار والمفاتيح وشرايط التقدم والسلايدر والحاجات المختارة، أحمر غامق في الفاتح وأفتح في الكحلي الغامق عشان يبان. وصور المشغّل بقت بعرض الشاشة."
   }
 }
