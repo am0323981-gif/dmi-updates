@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "1.3.3",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.3.3.apk",
-  "sizeBytes": 5660356,
-  "sha256": "e13b9074efe6009a61b8310f7b760553b5755db4eb0695ad61889f37c2b8c72b",
+  "versionCode": 19,
+  "versionName": "1.3.4",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.3.4.apk",
+  "sizeBytes": 5667445,
+  "sha256": "88c4508d51d788c90d41ea7afbc8e9f505f1ade988d1a11171b4c808672dbbf7",
   "notes": {
-    "en": "Security housekeeping: file sharing limited to the finished downloads folder, cloud backup off, WebView file and location access hardened. The checksum row now fits one line, and the statistics speed card shows the best speed from the first download.",
-    "ar": "تأمين: مشاركة الملفات بقت محدودة على مجلد التحميلات المكتملة، والنسخ الاحتياطي السحابي اتقفل، وصلاحيات الملفات والموقع في المتصفح الداخلي اتأمّنت. وكمان سطر الـ checksum بقى في سطر واحد، وكارت السرعة في الإحصائيات بيعرض أسرع سرعة من أول تحميل."
+    "en": "The update sheet animates, toolbar icons that were invisible in dark mode are fixed, the dark theme is deep navy instead of pure black, and settings are now collapsible groups that open and close smoothly. The speed slider shows Arabic-Indic digits in Arabic.",
+    "ar": "شيت التحديث بقى فيه أنيميشن خفيف، وأيقونات الشريط اللي كانت مش باينة في الدارك اتصلحت، والدارك بقى كحلي غامق بدل الأسود الصريح، والإعدادات بقت مجموعات بتفتح وتقفل بسلاسة. وكمان سلايدر السرعة بيعرض أرقام عربية."
   }
 }
