@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "1.3.2",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.3.2.apk",
-  "sizeBytes": 5659392,
-  "sha256": "8214f0faab88c72156d2935d3d0ab7d4875b5c4f1d72d84ef54059207290a815",
+  "versionCode": 18,
+  "versionName": "1.3.3",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.3.3.apk",
+  "sizeBytes": 5660356,
+  "sha256": "e13b9074efe6009a61b8310f7b760553b5755db4eb0695ad61889f37c2b8c72b",
   "notes": {
-    "en": "The in-app update now installs itself: one Update button, in-app progress with speed, one system confirmation, then the app reopens on the new version. No APK file to find.",
-    "ar": "التحديث من جوه التطبيق بقى يثبّت نفسه: زرار Update واحد، تقدّم وسرعة جوه التطبيق، تأكيد واحد من النظام، وبعدها التطبيق يفتح على النسخة الجديدة. مفيش ملف APK تدور عليه."
+    "en": "Security housekeeping: file sharing limited to the finished downloads folder, cloud backup off, WebView file and location access hardened. The checksum row now fits one line, and the statistics speed card shows the best speed from the first download.",
+    "ar": "تأمين: مشاركة الملفات بقت محدودة على مجلد التحميلات المكتملة، والنسخ الاحتياطي السحابي اتقفل، وصلاحيات الملفات والموقع في المتصفح الداخلي اتأمّنت. وكمان سطر الـ checksum بقى في سطر واحد، وكارت السرعة في الإحصائيات بيعرض أسرع سرعة من أول تحميل."
   }
 }
