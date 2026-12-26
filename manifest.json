@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "1.4.0.10",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.4.0.10.apk",
-  "sizeBytes": 5710807,
-  "sha256": "1c0c995907235fad78db2e672a517fbe1892ad185b3247b222b5b8150cc595d9",
+  "versionCode": 22,
+  "versionName": "1.5",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.apk",
+  "sizeBytes": 5820895,
+  "sha256": "26d5454c3f70b8a6f1d079748e3a763aa960e21b07cd6c710a5dee59bc42f67e",
   "notes": {
-    "en": "The app now wears the logo's red instead of blue: buttons, switches, progress bars, sliders and selected states, a deeper red in light mode and a brighter one in the navy dark theme so it stays readable. Viewer images now fill the screen width.",
-    "ar": "التطبيق بقى باللون الأحمر بتاع اللوجو بدل الأزرق: الأزرار والمفاتيح وشرايط التقدم والسلايدر والحاجات المختارة، أحمر غامق في الفاتح وأفتح في الكحلي الغامق عشان يبان. وصور المشغّل بقت بعرض الشاشة."
+    "en": "RAR archives now extract like zips, sharing a link into DMI opens the download sheet first, downloads can be scheduled to start later on their own, an optional fingerprint lock with the phone PIN as fallback, and search by file name in the downloads list.",
+    "ar": "ملفات RAR بقت تتفك زي الـ ZIP، ولما تشارك لينك على DMI بيفتح شيت التحميل الأول، وتقدر تجدول التحميلات تبدأ لوحدها بعدين، وقفل اختياري بالبصمة والـ PIN بديل، وبحث باسم الملف في قائمة التحميلات."
   }
 }
