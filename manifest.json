@@ -1,11 +1,11 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.1",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.1.apk",
-  "sizeBytes": 5834123,
-  "sha256": "b663247f3aff602a59062c9a4452b559ff340645fc9eaba6d3ad988cbe24858a",
+  "versionCode": 24,
+  "versionName": "1.5.2",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.2.apk",
+  "sizeBytes": 5837371,
+  "sha256": "2d2e181f6218908f2c39fcf193edc7cff79bee463aae9386715705f482c9e5df",
   "notes": {
-    "en": "Links that are pages rather than files now resolve properly: redirects are followed, the real file name and size come from the server, an HTML page is never saved as a file, and a page that hides its link opens in DMI's own browser so its button downloads through the app.",
-    "ar": "اللينكات اللي صفحات مش ملفات بقت تتحل صح: بيتابع الـ redirect، واسم الملف وحجمه الحقيقيين بيجيبهم من السيرفر، ومش بيحفظ صفحة HTML كملف، والصفحة اللي مخبية اللينك بتفتح في متصفح DMI نفسه عشان زرارها ينزّل من خلال التطبيق."
+    "en": "The browser's start page is now a Google-style home: a centred wordmark, a large search box, suggestions as you type, real Google results, and a typed URL opens the site directly.",
+    "ar": "صفحة البداية في المتصفح بقت زي جوجل: اللوجو في النص، خانة بحث كبيرة، اقتراحات وانت بتكتب، نتايج جوجل الحقيقية، ولو كتبت لينك بيفتح الموقع على طول."
   }
 }
