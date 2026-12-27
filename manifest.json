@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "1.5",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.apk",
-  "sizeBytes": 5820895,
-  "sha256": "26d5454c3f70b8a6f1d079748e3a763aa960e21b07cd6c710a5dee59bc42f67e",
+  "versionCode": 23,
+  "versionName": "1.5.1",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.1.apk",
+  "sizeBytes": 5834123,
+  "sha256": "b663247f3aff602a59062c9a4452b559ff340645fc9eaba6d3ad988cbe24858a",
   "notes": {
-    "en": "RAR archives now extract like zips, sharing a link into DMI opens the download sheet first, downloads can be scheduled to start later on their own, an optional fingerprint lock with the phone PIN as fallback, and search by file name in the downloads list.",
-    "ar": "ملفات RAR بقت تتفك زي الـ ZIP، ولما تشارك لينك على DMI بيفتح شيت التحميل الأول، وتقدر تجدول التحميلات تبدأ لوحدها بعدين، وقفل اختياري بالبصمة والـ PIN بديل، وبحث باسم الملف في قائمة التحميلات."
+    "en": "Links that are pages rather than files now resolve properly: redirects are followed, the real file name and size come from the server, an HTML page is never saved as a file, and a page that hides its link opens in DMI's own browser so its button downloads through the app.",
+    "ar": "اللينكات اللي صفحات مش ملفات بقت تتحل صح: بيتابع الـ redirect، واسم الملف وحجمه الحقيقيين بيجيبهم من السيرفر، ومش بيحفظ صفحة HTML كملف، والصفحة اللي مخبية اللينك بتفتح في متصفح DMI نفسه عشان زرارها ينزّل من خلال التطبيق."
   }
 }
