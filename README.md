@@ -6,15 +6,15 @@ This repository exists to publish DMI builds and nothing private is in it.
 
 ## Latest build
 
-- Version: 1.5.5 (versionCode 27)
-- File: `dmi-1.5.5.apk`
-- Size: 5839539 bytes
-- SHA-256: `0438b7758a0feeb522821b8b6f9a4ceb5baaa92b4c0e34d254d92fcc50b1c623`
+- Version: 1.5.6 (versionCode 28)
+- File: `dmi-1.5.6.apk`
+- Size: 5840715 bytes
+- SHA-256: `9988e2387f2901ad7b3ee69b3614b83f8d6697336f7e0186ed1498df1b2455d9`
 
 ## Previous builds
 
+- 1.5.5 (versionCode 27) - `dmi-1.5.5.apk`
 - 1.5.4 (versionCode 26) - `dmi-1.5.4.apk`
-- 1.5.3 (versionCode 25) - `dmi-1.5.3.apk`
 
 ## Update manifest
 
