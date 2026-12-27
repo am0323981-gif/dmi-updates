@@ -1,11 +1,11 @@
 {
-  "versionCode": 27,
-  "versionName": "1.5.5",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.5.apk",
-  "sizeBytes": 5839539,
-  "sha256": "0438b7758a0feeb522821b8b6f9a4ceb5baaa92b4c0e34d254d92fcc50b1c623",
+  "versionCode": 28,
+  "versionName": "1.5.6",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.6.apk",
+  "sizeBytes": 5840715,
+  "sha256": "9988e2387f2901ad7b3ee69b3614b83f8d6697336f7e0186ed1498df1b2455d9",
   "notes": {
-    "en": "Links that open in a new window now load in the same tab, so Back returns to the page you came from instead of the search page, and ads can no longer take over the page or open a tab of their own.",
-    "ar": "اللينكات اللي بتفتح في نافذة جديدة بقت تفتح في نفس التاب، فالرجوع بيرجعك للصفحة اللي جيت منها بدل صفحة البحث، والإعلانات مابقتش تقدر تسيطر على الصفحة ولا تفتح تاب لوحدها."
+    "en": "Ad popups that opened their own tab are now blocked at the source, links open in the tab you are reading so Back returns to your page, the search page is no longer a tab, and ad tabs left over from older versions are dropped on upgrade.",
+    "ar": "الإعلانات اللي كانت بتفتح تاب لوحدها بقت متقفلة من الأصل، واللينكات بتفتح في نفس التاب اللي بتقرأ فيه فالرجوع بيرجعك لصفحتك، وصفحة البحث مابقتش تاب، وتابات الإعلانات القديمة بتتشال مع التحديث."
   }
 }
