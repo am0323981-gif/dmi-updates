@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "1.5.2",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.2.apk",
-  "sizeBytes": 5837371,
-  "sha256": "2d2e181f6218908f2c39fcf193edc7cff79bee463aae9386715705f482c9e5df",
+  "versionCode": 25,
+  "versionName": "1.5.3",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.3.apk",
+  "sizeBytes": 5837231,
+  "sha256": "c172f7234f78aa71e72003ed1243cef83e6497845e7329baca7554c7a2b2e597",
   "notes": {
-    "en": "The browser's start page is now a Google-style home: a centred wordmark, a large search box, suggestions as you type, real Google results, and a typed URL opens the site directly.",
-    "ar": "صفحة البداية في المتصفح بقت زي جوجل: اللوجو في النص، خانة بحث كبيرة، اقتراحات وانت بتكتب، نتايج جوجل الحقيقية، ولو كتبت لينك بيفتح الموقع على طول."
+    "en": "The line under the Google-style home page is gone, so it is just the wordmark, the search box and the two buttons.",
+    "ar": "السطر اللي كان تحت صفحة البداية زي جوجل اتشال، فبقت اللوجو وخانة البحث والزرين بس."
   }
 }
