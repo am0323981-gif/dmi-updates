@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "1.5.4",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.4.apk",
-  "sizeBytes": 5837279,
-  "sha256": "9933abd639fd6301cff59788564e1fecdf03c2658c487522819ed7f9566f24a1",
+  "versionCode": 27,
+  "versionName": "1.5.5",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.5.apk",
+  "sizeBytes": 5839539,
+  "sha256": "0438b7758a0feeb522821b8b6f9a4ceb5baaa92b4c0e34d254d92fcc50b1c623",
   "notes": {
-    "en": "Back now closes an ad's popup and returns to the page instead of jumping to the search page, goes exactly one entry back, and ads that try to open a window on their own no longer open one.",
-    "ar": "زرار الرجوع بقى يقفل البوب أب بتاع الإعلان ويرجعك للصفحة بدل ما ينط لصفحة البحث، وبيرجع خطوة واحدة بالظبط، والإعلانات اللي بتحاول تفتح نافذة لوحدها مابقتش تفتح."
+    "en": "Links that open in a new window now load in the same tab, so Back returns to the page you came from instead of the search page, and ads can no longer take over the page or open a tab of their own.",
+    "ar": "اللينكات اللي بتفتح في نافذة جديدة بقت تفتح في نفس التاب، فالرجوع بيرجعك للصفحة اللي جيت منها بدل صفحة البحث، والإعلانات مابقتش تقدر تسيطر على الصفحة ولا تفتح تاب لوحدها."
   }
 }
