@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.3",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.3.apk",
-  "sizeBytes": 5837231,
-  "sha256": "c172f7234f78aa71e72003ed1243cef83e6497845e7329baca7554c7a2b2e597",
+  "versionCode": 26,
+  "versionName": "1.5.4",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.4.apk",
+  "sizeBytes": 5837279,
+  "sha256": "9933abd639fd6301cff59788564e1fecdf03c2658c487522819ed7f9566f24a1",
   "notes": {
-    "en": "The line under the Google-style home page is gone, so it is just the wordmark, the search box and the two buttons.",
-    "ar": "السطر اللي كان تحت صفحة البداية زي جوجل اتشال، فبقت اللوجو وخانة البحث والزرين بس."
+    "en": "Back now closes an ad's popup and returns to the page instead of jumping to the search page, goes exactly one entry back, and ads that try to open a window on their own no longer open one.",
+    "ar": "زرار الرجوع بقى يقفل البوب أب بتاع الإعلان ويرجعك للصفحة بدل ما ينط لصفحة البحث، وبيرجع خطوة واحدة بالظبط، والإعلانات اللي بتحاول تفتح نافذة لوحدها مابقتش تفتح."
   }
 }
