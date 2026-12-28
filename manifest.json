@@ -1,11 +1,11 @@
 {
-  "versionCode": 31,
-  "versionName": "1.6.2",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.2.apk",
-  "sizeBytes": 5854755,
-  "sha256": "3c049a26f6a06247c91caadb88a6e39a4eff283a4a62b0c3ca49f726e84333eb",
+  "versionCode": 32,
+  "versionName": "1.6.3",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.3.apk",
+  "sizeBytes": 5855791,
+  "sha256": "a74dd54d3e25d0cf458a2e7752c912139faeafcda8663d090d78bdd140d329ad",
   "notes": {
-    "en": "Fixes sharing a saved file to other apps, and centres video in the viewer.",
-    "ar": "صلّح مشاركة الملف المحفوظ مع التطبيقات التانية، والفيديو في المشغّل بقى في النص."
+    "en": "Video is centred in the viewer, and landscape plays fullscreen without restarting.",
+    "ar": "الفيديو في المشغّل بقى في النص، واللاندسكيب بيشتغل فُل سكرين من غير ما يعيد من الأول."
   }
 }
