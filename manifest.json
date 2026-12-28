@@ -1,11 +1,11 @@
 {
-  "versionCode": 28,
-  "versionName": "1.5.6",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.5.6.apk",
-  "sizeBytes": 5840715,
-  "sha256": "9988e2387f2901ad7b3ee69b3614b83f8d6697336f7e0186ed1498df1b2455d9",
+  "versionCode": 29,
+  "versionName": "1.6",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.apk",
+  "sizeBytes": 5854307,
+  "sha256": "2962c87b07b39f772f0665ca68db88789d961b793383db5f5f6a77892083310f",
   "notes": {
-    "en": "Ad popups that opened their own tab are now blocked at the source, links open in the tab you are reading so Back returns to your page, the search page is no longer a tab, and ad tabs left over from older versions are dropped on upgrade.",
-    "ar": "الإعلانات اللي كانت بتفتح تاب لوحدها بقت متقفلة من الأصل، واللينكات بتفتح في نفس التاب اللي بتقرأ فيه فالرجوع بيرجعك لصفحتك، وصفحة البحث مابقتش تاب، وتابات الإعلانات القديمة بتتشال مع التحديث."
+    "en": "Files now open inside the app, HLS video downloads with a quality choice, search in history and favourites, and a queue you can reorder. Also fixes a bug that could lose download data on upgrade.",
+    "ar": "الملفات بقت تفتح جوه التطبيق، وتحميل فيديو HLS باختيار الجودة، وبحث في التاريخ والمفضلة، وترتيب الطابور. وكمان صلّح بق كان ممكن يضيّع بيانات التحميل مع التحديث."
   }
 }
