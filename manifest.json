@@ -1,11 +1,11 @@
 {
-  "versionCode": 34,
-  "versionName": "1.8",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.8.apk",
-  "sizeBytes": 5881227,
-  "sha256": "0cc6b476610a70550b720708d3f60d5159cee755354ffef4314777f831c2a2f3",
+  "versionCode": 35,
+  "versionName": "1.8.1",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.8.1.apk",
+  "sizeBytes": 5885903,
+  "sha256": "0cb19b1b8f43c3b7bef906c0a4d02e010756aa86f23f777eccb0d572ed2ca94b",
   "notes": {
-    "en": "Downloads now save to Downloads/DMI so they show up in Files and other apps, existing files migrate automatically, opening a file asks which app to use and remembers it, and share sends a type any app accepts.",
-    "ar": "التحميلات بقت بتتحفظ في Downloads/DMI فبتظهر في الملفات والتطبيقات التانية، والملفات القديمة بتتنقل لوحدها، ولما تفتح ملف بيسألك تفتحه بأنهي تطبيق وبيفتكر اختيارك، والمشاركة بتبعت نوع أي تطبيق يقبله."
+    "en": "Share now always opens the app chooser and sends a type any app accepts, and any failure names its reason.",
+    "ar": "المشاركة بقت بتفتح اختيار التطبيقات على طول وتبعت نوع أي تطبيق يقبله، ولو حصل خطأ بيقول السبب."
   }
 }
