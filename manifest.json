@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "1.6",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.apk",
-  "sizeBytes": 5854307,
-  "sha256": "2962c87b07b39f772f0665ca68db88789d961b793383db5f5f6a77892083310f",
+  "versionCode": 30,
+  "versionName": "1.6.1",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.1.apk",
+  "sizeBytes": 5855371,
+  "sha256": "bd416ec73a079bd102917f7d4e72a17737c349940acf013eb5a0cd840e05009f",
   "notes": {
-    "en": "Files now open inside the app, HLS video downloads with a quality choice, search in history and favourites, and a queue you can reorder. Also fixes a bug that could lose download data on upgrade.",
-    "ar": "الملفات بقت تفتح جوه التطبيق، وتحميل فيديو HLS باختيار الجودة، وبحث في التاريخ والمفضلة، وترتيب الطابور. وكمان صلّح بق كان ممكن يضيّع بيانات التحميل مع التحديث."
+    "en": "Fixes the crash when opening a saved file, and saved files now open inside the app.",
+    "ar": "صلّح الكراش اللي كان بيحصل لما تفتح ملف محفوظ، والملفات المحفوظة بقت تفتح جوه التطبيق."
   }
 }
