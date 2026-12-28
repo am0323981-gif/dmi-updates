@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "1.7",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.7.apk",
-  "sizeBytes": 5869195,
-  "sha256": "7f95afb8388f050074c406ca61d895572444143e957f29a0443a6419f087756d",
+  "versionCode": 34,
+  "versionName": "1.8",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.8.apk",
+  "sizeBytes": 5881227,
+  "sha256": "0cc6b476610a70550b720708d3f60d5159cee755354ffef4314777f831c2a2f3",
   "notes": {
-    "en": "A new media player with gestures, playback speed, a lock and resume, plus a share fix that falls back when nothing on the phone accepts the file type.",
-    "ar": "مشغّل ميديا جديد بجستشرات وسرعة تشغيل وقفل واستكمال من حيث وقفت، ومشاركة اتصلحت بتلاقي بديل لما مفيش تطبيق على الموبايل يقبل نوع الملف."
+    "en": "Downloads now save to Downloads/DMI so they show up in Files and other apps, existing files migrate automatically, opening a file asks which app to use and remembers it, and share sends a type any app accepts.",
+    "ar": "التحميلات بقت بتتحفظ في Downloads/DMI فبتظهر في الملفات والتطبيقات التانية، والملفات القديمة بتتنقل لوحدها، ولما تفتح ملف بيسألك تفتحه بأنهي تطبيق وبيفتكر اختيارك، والمشاركة بتبعت نوع أي تطبيق يقبله."
   }
 }
