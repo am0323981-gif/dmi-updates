@@ -1,11 +1,11 @@
 {
-  "versionCode": 30,
-  "versionName": "1.6.1",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.1.apk",
-  "sizeBytes": 5855371,
-  "sha256": "bd416ec73a079bd102917f7d4e72a17737c349940acf013eb5a0cd840e05009f",
+  "versionCode": 31,
+  "versionName": "1.6.2",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.6.2.apk",
+  "sizeBytes": 5854755,
+  "sha256": "3c049a26f6a06247c91caadb88a6e39a4eff283a4a62b0c3ca49f726e84333eb",
   "notes": {
-    "en": "Fixes the crash when opening a saved file, and saved files now open inside the app.",
-    "ar": "صلّح الكراش اللي كان بيحصل لما تفتح ملف محفوظ، والملفات المحفوظة بقت تفتح جوه التطبيق."
+    "en": "Fixes sharing a saved file to other apps, and centres video in the viewer.",
+    "ar": "صلّح مشاركة الملف المحفوظ مع التطبيقات التانية، والفيديو في المشغّل بقى في النص."
   }
 }
