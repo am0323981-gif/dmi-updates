@@ -1,11 +1,11 @@
 {
-  "versionCode": 35,
-  "versionName": "1.8.1",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.8.1.apk",
-  "sizeBytes": 5885903,
-  "sha256": "0cb19b1b8f43c3b7bef906c0a4d02e010756aa86f23f777eccb0d572ed2ca94b",
+  "versionCode": 36,
+  "versionName": "1.9",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.9.apk",
+  "sizeBytes": 5891039,
+  "sha256": "f4ac5606eb76a32fcb06c0f2afa9863459f3d3f5f7956ad69a2a4830a1fc1908",
   "notes": {
-    "en": "Share now always opens the app chooser and sends a type any app accepts, and any failure names its reason.",
-    "ar": "المشاركة بقت بتفتح اختيار التطبيقات على طول وتبعت نوع أي تطبيق يقبله، ولو حصل خطأ بيقول السبب."
+    "en": "A page can no longer send you to another site without a tap, and it steps back if an ad window opens. It also detects the video and audio a page loads so you can pick a quality.",
+    "ar": "الصفحة مابقتش تقدر توديك لموقع تاني من غير ما تدوس، وبيرجع خطوة لو إعلان فتح نافذة. وكمان بيكتشف الفيديو والصوت اللي الصفحة بتحمّله عشان تختار الجودة."
   }
 }
