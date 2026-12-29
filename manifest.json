@@ -1,11 +1,11 @@
 {
-  "versionCode": 37,
-  "versionName": "1.9.1",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.9.1.apk",
-  "sizeBytes": 5891199,
-  "sha256": "2ab20d4444bcefcb4a6ba00d7b0ccfe83bd8977f82b309617757314246ea342a",
+  "versionCode": 38,
+  "versionName": "1.9.2",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.9.2.apk",
+  "sizeBytes": 5899163,
+  "sha256": "56f02ee297c1490ea2a93a4019ed386539bd2f874e42a93358cedda8eb8691a5",
   "notes": {
-    "en": "Wording only: the messages about a page link now read as DMI opening the page to find the file, instead of refusing it.",
-    "ar": "تغيير في الكلام بس: رسايل لينك الصفحة بقت بتقول إن DMI هيفتح الصفحة عشان يلاقي الملف، بدل ما كان بيقول إنه رافض."
+    "en": "The browser now learns ad sites: if a jump sends you somewhere and you come straight back, that site is blocked from then on, and the settings list lets you remove any of them.",
+    "ar": "المتصفح بقى بيتعلم مواقع الإعلانات: لو نقلة ودّتك لموقع ورجعت على طول، الموقع ده بيتقفل بعد كده، وفي الإعدادات تقدر تشيل أي واحد منهم."
   }
 }
