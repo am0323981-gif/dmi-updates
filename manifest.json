@@ -1,11 +1,11 @@
 {
-  "versionCode": 36,
-  "versionName": "1.9",
-  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.9.apk",
-  "sizeBytes": 5891039,
-  "sha256": "f4ac5606eb76a32fcb06c0f2afa9863459f3d3f5f7956ad69a2a4830a1fc1908",
+  "versionCode": 37,
+  "versionName": "1.9.1",
+  "apkUrl": "https://am0323981-gif.github.io/dmi-updates/dmi-1.9.1.apk",
+  "sizeBytes": 5891199,
+  "sha256": "2ab20d4444bcefcb4a6ba00d7b0ccfe83bd8977f82b309617757314246ea342a",
   "notes": {
-    "en": "A page can no longer send you to another site without a tap, and it steps back if an ad window opens. It also detects the video and audio a page loads so you can pick a quality.",
-    "ar": "الصفحة مابقتش تقدر توديك لموقع تاني من غير ما تدوس، وبيرجع خطوة لو إعلان فتح نافذة. وكمان بيكتشف الفيديو والصوت اللي الصفحة بتحمّله عشان تختار الجودة."
+    "en": "Wording only: the messages about a page link now read as DMI opening the page to find the file, instead of refusing it.",
+    "ar": "تغيير في الكلام بس: رسايل لينك الصفحة بقت بتقول إن DMI هيفتح الصفحة عشان يلاقي الملف، بدل ما كان بيقول إنه رافض."
   }
 }
